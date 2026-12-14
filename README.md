@@ -15,7 +15,7 @@ I'm training as an IT specialist for system integration in Hamburg. At home I ru
 | **[ravnix](https://github.com/nemesis398/ravnix)** | My laptop and my server as one system. The terminal sessions keep running when I close the lid. |
 | **[skrá](https://github.com/nemesis398/skra)** | One nice page for printing and scanning on Linux. |
 | **[súðr](https://github.com/nemesis398/sudr)** | Drop in a recording, get the transcript. A web interface for my whisper server. |
-| **[hlidskjalf](https://github.com/nemesis398/hlidskjalf)** | One page for the whole homelab: every machine and service live, with a long history. |
+| **[hlidskjalf](https://github.com/nemesis398/hlidskjalf)** | One page for the whole homelab: every machine and service live, from Beszel and Uptime Kuma. |
 | **[Catppuccin userstyles](https://github.com/nemesis398/catppuccin-userstyles)** | Catppuccin for 15 sites the official collection doesn't cover yet. |
 | **[galdr](https://github.com/nemesis398/galdr)** | My plugins for Claude Code in one marketplace. |
 
