@@ -1,10 +1,9 @@
-```text
-~ $ whoami
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg">
+  <img src="assets/whoami-light.svg" alt="~ $ whoami: Mika Böhme">
+</picture>
 
-# Mika Böhme
-
-I run my own homelab with open source tools, and build new ones where the existing ones aren't enough.
+**I run my own homelab with open source tools, and build new ones where the existing ones aren't enough.**
 
 I'm training as an IT specialist for system integration in Hamburg. At home I run two Proxmox nodes, a NAS and two rented servers. When a tool is missing, or doesn't quite fit the way I work, I build one.
 
